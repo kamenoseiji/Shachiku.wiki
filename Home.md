@@ -7,6 +7,8 @@
 # 最初に1度だけ実行 / Procedure at the first time
 1. 自分のGoogleアカウントにログイン / Log in to your Google account.
 1. Google Drive内に作業用フォルダを作成 (ここではShachikuという名前とする) / Create a working folder and name it (e.g., Shachiku).
+1. Shachikuフォルダのリンクを取得しておく。/ Get the URL of the Shachiku folder.
+
 1. Shachikuフォルダに 2_Shachiku_202101.xlsx をアップロード / Upload 2_Shachiku_202101.xlsx
 1. 2_Shachiku_202101.xlsxは"報告書ひな形"と"2_Shachiku_202101"の２つのシートを持つことを確認。/ Confirm that 2_Shachiku_202101.xlsx has two sheets, "報告書ひな形" and "2_Shachiku_202101".
 1. 報告書ひな形のセルI7 (所属・職), I8 (氏名), M8 (PDF書き出しリンク) を修正する。/ Edit cell I7 (your position), I8 (your name), and M8 (Link to the working directory).
