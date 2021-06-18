@@ -14,7 +14,13 @@
 ![報告書ひな形](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen4.png)
 1. 報告書ひな形のセルI7 (所属・職), I8 (氏名), M8 (Step.3で取得したShachikuフォルダのリンク) を修正する。/ Edit cell I7 (your position), I8 (your name), and M8 (Link to the Shachiku folder obtained at Step.3).
 1. 「ツール」メニューからスクリプトエディタを開き、LogPDF.gsのコードを書き入れる。/ Select 'Tools' in the menu and open the Script Editor. Then, copy the LogPDF.gs.
-1. スクリプトエディタのメニューで「実行」を選択し、スクリプトをテストする。うまくいけばShachikuフォルダにPDFが生成される。/ Try "Run" in the script editor to test. It will generate a PDF in the Shachiku folder.
+1. スクリプトエディタのメニューで「実行」を選択し、スクリプトをテストする。承認を求められるので「権限を確認」。/ Try "Run" in the script editor to test.　You'll be asked permission.
+![権限を確認](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen1.png)
+1．「このアプリはGoogleで確認されていません」と言われるので、リスクを理解してShachikuへ移動。/ Accept the risk and move to Shachiku in the popup window.
+![確認](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen2.png)
+1. Shachikuにアクセス許可を与える。/ Give Shachiku access permission
+![access](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen3.png)
+1. 運がよければShachikuフォルダにPDFが生成される。/ If you are lucky, it will generate a PDF in the Shachiku folder.
 
 # 報告書作成の都度 / Every time to make a report
 1. 事務から送られる研究業務日誌を、2_Shachiku_202101.xlsxの2_Shachiku_202101シートに書き入れる / Add your work log that NAOJ admin send you into 2_Shachiku_202101 sheet.
