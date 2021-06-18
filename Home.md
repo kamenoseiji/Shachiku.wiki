@@ -16,8 +16,7 @@
 1. 「ツール」メニューからスクリプトエディタを開き、LogPDF.gsのコードを書き入れる。/ Select 'Tools' in the menu and open the Script Editor. Then, copy the LogPDF.gs.
 1. スクリプトエディタのメニューで「実行」を選択し、スクリプトをテストする。承認を求められるので「権限を確認」。/ Try "Run" in the script editor to test.　You'll be asked permission.
 ![権限を確認](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen1.png)\
-
-1.「このアプリはGoogleで確認されていません」と言われるので、リスクを理解してShachikuへ移動。/ Accept the risk and move to Shachiku in the popup window.
+1. 「このアプリはGoogleで確認されていません」と言われるので、リスクを理解してShachikuへ移動。/ Accept the risk and move to Shachiku in the popup window.
 ![確認](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen2.png)
 1. Shachikuにアクセス許可を与える。/ Give Shachiku access permission
 ![access](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen3.png)
