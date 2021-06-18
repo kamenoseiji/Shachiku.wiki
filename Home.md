@@ -14,5 +14,13 @@
 ![報告書ひな形](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen4.png)
 1. 報告書ひな形のセルI7 (所属・職), I8 (氏名), M8 (Step.3で取得したShachikuフォルダのリンク) を修正する。/ Edit cell I7 (your position), I8 (your name), and M8 (Link to the Shachiku folder obtained at Step.3).
 1. 「ツール」メニューからスクリプトエディタを開き、LogPDF.gsのコードを書き入れる。/ Select 'Tools' in the menu and open the Script Editor. Then, copy the LogPDF.gs.
+1. スクリプトエディタのメニューで「実行」を選択し、スクリプトをテストする。うまくいけばShachikuフォルダにPDFが生成される。/ Try "Run" in the script editor to test. It will generate a PDF in the Shachiku folder.
+
+# 報告書作成の都度 / Every time to make a report
+1. 事務から送られる研究業務日誌を、2_Shachiku_202101.xlsxの2_Shachiku_202101シートに書き入れる / Add your work log that NAOJ admin send you into 2_Shachiku_202101 sheet.
+1. 2_Shachiku_202101シートのEカラムに、在宅勤務の記録を書き入れる。/ Enter your work-at-home activities in E column of the 2_Shachiku_202101 sheet.
+1. 報告書ひな形シートのセルM9とM10に、報告書を作成する期間を指定する。/ Enter the period to report into cells M9 and M10 of the 報告書ひな形 sheet.
+1. スクリプトエディタのメニューで「実行」して報告書PDFを作成する。/ "Run" in the script editor to generate a PDF in the Shachiku folder.
+
 
 
