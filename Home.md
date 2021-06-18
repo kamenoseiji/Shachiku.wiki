@@ -11,4 +11,6 @@
 ![Link to the Shachiku folder](https://github.com/kamenoseiji/Shachiku/blob/main/images/Screen0.png)
 1. Shachikuフォルダに 2_Shachiku_202101.xlsx をアップロード / Upload 2_Shachiku_202101.xlsx
 1. 2_Shachiku_202101.xlsxは"報告書ひな形"と"2_Shachiku_202101"の２つのシートを持つことを確認。/ Confirm that 2_Shachiku_202101.xlsx has two sheets, "報告書ひな形" and "2_Shachiku_202101".
-1. 報告書ひな形のセルI7 (所属・職), I8 (氏名), M8 (PDF書き出しリンク) を修正する。/ Edit cell I7 (your position), I8 (your name), and M8 (Link to the working directory).
+1. 報告書ひな形のセルI7 (所属・職), I8 (氏名), M8 (Step.3で取得したShachikuフォルダのリンク) を修正する。/ Edit cell I7 (your position), I8 (your name), and M8 (Link to the Shachiku folder obtained at Step.3).
+
+
